@@ -68,7 +68,7 @@ Six of them, not the whole pile. The rest lives in [my repositories](https://git
 
 <picture><img src="assets/rule.svg" alt="" width="420" height="6"></picture>
 
-When somebody is paying, it looks calmer. Python, TypeScript and Rust services, REST APIs and microservices, PostgreSQL and pgvector, Elasticsearch, data pipelines, AWS and Docker on Linux, which is what I develop on every day, and LLM work that has to stay grounded in real sources instead of vibes. Same person, fewer jokes in the commit messages.
+Python, TypeScript and Rust services, REST APIs and microservices, PostgreSQL and pgvector, Elasticsearch, data pipelines, AWS and Docker on Linux, which is what I develop on every day, and LLM work that has to stay grounded in real sources instead of vibes. Same person, fewer jokes in the commit messages.
 
 ### Say hi
 
