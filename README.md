@@ -5,7 +5,7 @@
 
 <a href="https://me.vinicioslugli.dev/"><img src="assets/banner.svg" alt="Vinicios Lugli. Software engineer in Araçatuba, Brazil. I build full-stack applications, work with AI, and write low-level systems software."></a>
 
-Building [Lugli2D](https://vinicioslugli.github.io/Lugli2D/), a programming language for 2D games. Below is a whole program beside the game it runs. The car waits at the red light with a single `wait`, and the lit line is the one running.
+Building [Lugli2D](https://vinicioslugli.github.io/Lugli2D/), a programming language for 2D games.
 
 <img src="assets/lugli.svg" alt="A Lugli2D program beside the game it runs, with the running line lit: a car drives down a road, stops at the crosswalk while the traffic light is red, and drives on when it turns green.">
 
